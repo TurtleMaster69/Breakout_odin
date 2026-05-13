@@ -89,4 +89,3 @@ game_init :: proc(game: ^Game) {
 	)
 	particleGenerator.init(particleGenerator)
 }
-//tole je test
